@@ -79,7 +79,7 @@ window.WEDDING = {
     "nastya": { to: "Дорогая Настя", tier: "party", seats: 1 },
     "anzhela-faris": { to: "Дорогие Анжела и Фарис", tier: "party", seats: 2 },
     "kirill": { to: "Дорогой Кирилл", tier: "party", seats: 1 },
-    "oksana-tema-roma": { to: "Дорогие Оксана, Рома и Тёма", tier: "party", seats: 3 }
+    "oksana-tema-roma": { to: "Дорогие Ксюша, Рома и Тёма", tier: "party", seats: 3 }
   },
   defaultTier: "party",
   defaultGreeting: "Дорогие гости",
