@@ -67,7 +67,7 @@ window.WEDDING = {
     "mariya": { to: "Дорогая Мария", tier: "party", seats: 1 },
     "hristina": { to: "Дорогая Христина", tier: "party", seats: 1 },
     "sofya": { to: "Дорогая Софья", tier: "party", seats: 1 },
-    "oksana": { to: "Дорогая тётя Оксана", tier: "party", seats: 1 },
+    "oksana": { to: "Дорогая тётя Оксана", tier: "party", seats: 1, formal: true },
     "daniil-masha": { to: "Дорогие Даниил и Маша", tier: "party", seats: 2 },
     "andrey-vika": { to: "Дорогие Андрей, Вика и Миша", tier: "party", seats: 3 },
 "liza-sasha": { to: "Дорогие Лиза, Саша и Женя", tier: "party", seats: 3 },
